@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme Colors -->
+    <color name="purple_neon">#8B5CFF</color>
+    <color name="purple_neon_dark">#6B3CDF</color>
+    <color name="pink_accent">#FF6FB5</color>
+
+    <color name="red_gaming">#FF3B3B</color>
+    <color name="blue_cyber">#00D9FF</color>
+    <color name="green_matrix">#00FF88</color>
+    <color name="gold_elite">#FFD700</color>
+    <color name="white_ghost">#FFFFFF</color>
+
+    <!-- Background Colors -->
+    <color name="background_dark">#0A0A12</color>
+    <color name="card_background">#1A1A28</color>
+    <color name="card_background_light">#2A2440</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#CCCCCC</color>
+    <color name="text_tertiary">#999999</color>
+
+    <!-- Status Colors -->
+    <color name="success">#00FF88</color>
+    <color name="warning">#FFD700</color>
+    <color name="error">#FF3B3B</color>
+    <color name="info">#00D9FF</color>
+
+    <!-- System Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

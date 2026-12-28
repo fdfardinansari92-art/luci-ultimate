@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Luci Ultimate</string>
+
+    <!-- Main Menu -->
+    <string name="tab_home">Home</string>
+    <string name="tab_audio">Audio</string>
+    <string name="tab_games">Games</string>
+    <string name="tab_stats">Stats</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Home Page -->
+    <string name="welcome_title">Welcome back, Gamer!</string>
+    <string name="welcome_subtitle">Your gaming assistant is ready</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="active_features">Active Features</string>
+
+    <!-- Audio Equalizer -->
+    <string name="equalizer_title">Audio Equalizer</string>
+    <string name="equalizer_desc">Optimize game audio for footsteps, gunshots, and voice chat</string>
+    <string name="preset_footstep">Footstep Boost</string>
+    <string name="preset_gunfire">Gunfire Clarity</string>
+    <string name="preset_voice">Voice Chat Focus</string>
+    <string name="equalizer_on">Enable Equalizer</string>
+    <string name="equalizer_off">Disable Equalizer</string>
+
+    <!-- EQ Bands -->
+    <string name="band_volume">Volume</string>
+    <string name="band_boost">Boost</string>
+    <string name="band_car">Car / Engine</string>
+    <string name="band_gun">Gun / Blast</string>
+    <string name="band_voice">Chat / Voice</string>
+    <string name="band_footstep">Footstep</string>
+    <string name="band_background">Game Background</string>
+
+    <!-- Games -->
+    <string name="game_library">Game Library</string>
+    <string name="detected_games">Detected games on your device</string>
+    <string name="launch_game">Launch</string>
+    <string name="game_not_found">Game not found</string>
+
+    <!-- Performance -->
+    <string name="performance_monitor">Performance Monitor</string>
+    <string name="battery_level">Battery: %1$d%%</string>
+    <string name="battery_temp">Battery temperature: %1$d°C</string>
+    <string name="battery_hot">Battery temperature: %1$d°C (hot, FPS may drop)</string>
+    <string name="ram_free">RAM free: %.1f GB</string>
+    <string name="ping_status">Internet ping (Google, not BGMI server): %1$d ms</string>
+    <string name="ping_offline">Ping: No internet connection</string>
+
+    <!-- Settings -->
+    <string name="themes">Themes</string>
+    <string name="choose_theme">Choose Theme</string>
+    <string name="import_wallpaper">Import Wallpaper</string>
+    <string name="wallpaper_imported">Wallpaper imported successfully</string>
+    <string name="wallpaper_failed">Failed to load wallpaper</string>
+    <string name="dynamic_colors_extracted">Dynamic colors extracted! Restart app to apply.</string>
+
+    <!-- Permissions -->
+    <string name="permissions">Permissions</string>
+    <string name="enable_overlay">Enable Floating Overlay</string>
+    <string name="battery_optimization">Battery Optimization</string>
+    <string name="permission_granted">Permission already granted</string>
+    <string name="permission_required">Permission required</string>
+
+    <!-- Buttons -->
+    <string name="btn_launch_bgmi">Launch BGMI</string>
+    <string name="btn_enable_boost">Enable Audio Boost</string>
+    <string name="btn_show_stats">Show Performance Stats</string>
+    <string name="btn_apply">Apply</string>
+    <string name="btn_reset">Reset</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel">Luci Ultimate</string>
+    <string name="notification_equalizer_active">Equalizer is active</string>
+    <string name="notification_boost_active">Audio boost enabled</string>
+
+    <!-- About -->
+    <string name="about_app">Luci Ultimate v3.0\n\nOptimized for Infinix GT 30 Pro\nDesigned for BGMI &amp; competitive gaming\n\n⚠️ This app does not modify game files or bypass anti-cheat systems.</string>
+
+    <!-- AI Characters (for Phase 2) -->
+    <string name="ai_luci">LUCI</string>
+    <string name="ai_nova">NOVA</string>
+    <string name="ai_rex">REX</string>
+    <string name="ai_aura">AURA</string>
+    <string name="ai_titan">TITAN</string>
+    <string name="ai_pixel">PIXEL</string>
+
+    <!-- Features -->
+    <string name="feature_theme">Theme: %1$s</string>
+    <string name="feature_equalizer_active">Equalizer: Active</string>
+    <string name="feature_equalizer_inactive">Equalizer: Inactive</string>
+    <string name="feature_overlay_active">Floating Overlay: Enabled</string>
+    <string name="feature_overlay_inactive">Floating Overlay: Disabled</string>
+
+    <!-- Toasts -->
+    <string name="audio_boost_enabled">Audio boost enabled</string>
+    <string name="preset_applied">Preset applied</string>
+    <string name="equalizer_enabled">Equalizer enabled</string>
+    <string name="equalizer_disabled">Equalizer disabled</string>
+</resources>
