@@ -27,6 +27,7 @@ jobs:
           fi
           echo "Building in: $ROOT"
           cd "$ROOT"
+          sed -i 's/FAIL_ON_PROJECT_REPOS/PREFER_PROJECT/g' settings.gradle settings.gradle.kts 2>/dev/null || true
           if [ -f "./gradlew" ]; then
             chmod +x gradlew
             ./gradlew assembleDebug
@@ -38,3 +39,4 @@ jobs:
         with:
           name: luci-ultimate-debug
           path: "**/build/outputs/apk/debug/*.apk"
+          
