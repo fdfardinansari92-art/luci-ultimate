@@ -1,0 +1,23 @@
++ rm -rf b/gen b/cls b/res.zip b/unaligned.apk b/aligned.apk b/classes.dex b/luci.apk
++ mkdir -p b/gen b/cls
++ aapt2 version
+Android Asset Packaging Tool (aapt) 2.19-debian
++ aapt2 compile --dir a/GameVolume/app/src/main/res -o b/res.zip
++ aapt2 link -o b/unaligned.apk -I /home/claude/android34.jar --manifest b/AndroidManifest.xml --min-sdk-version 29 --target-sdk-version 35 --version-code 8 --version-name 2.6 --java b/gen b/res.zip
++ javac -version
+javac 21.0.13.1
+++ find a/GameVolume/app/src/main/java b/gen -name '*.java'
++ javac -nowarn -Xlint:deprecation -source 8 -target 8 -bootclasspath /home/claude/android34.jar:lam/lambda.jar -d b/cls a/GameVolume/app/src/main/java/com/example/gamevolume/MainActivity.java a/GameVolume/app/src/main/java/com/example/gamevolume/LiveView.java a/GameVolume/app/src/main/java/com/example/gamevolume/Ui.java a/GameVolume/app/src/main/java/com/example/gamevolume/CoachService.java a/GameVolume/app/src/main/java/com/example/gamevolume/Net.java a/GameVolume/app/src/main/java/com/example/gamevolume/LiveWall.java a/GameVolume/app/src/main/java/com/example/gamevolume/BoostService.java a/GameVolume/app/src/main/java/com/example/gamevolume/Panel.java a/GameVolume/app/src/main/java/com/example/gamevolume/Tools.java a/GameVolume/app/src/main/java/com/example/gamevolume/Coach.java b/gen/com/example/gamevolume/R.java
++ dalvik-exchange --dex --min-sdk-version=26 --output=b/classes.dex b/cls
++ cd b
++ zip -q unaligned.apk classes.dex
++ zipalign -f 4 unaligned.apk aligned.apk
++ apksigner sign --ks d.ks --ks-pass pass:android --out luci.apk aligned.apk
++ apksigner verify -v luci.apk
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
