@@ -45,6 +45,10 @@ jobs:
           EOF
             sed -i 's/@mipmap\/ic_launcher/@drawable\/ic_launcher_fallback/g' app/src/main/AndroidManifest.xml 2>/dev/null || true
           fi
+          MAIN_KT="app/src/main/java/com/luci/ultimate/MainActivity.kt"
+          if [ -f "$MAIN_KT" ] && ! grep -q "LayoutParams" "$MAIN_KT"; then
+            sed -i '0,/^package /s//&\nimport android.widget.LinearLayout.LayoutParams/' "$MAIN_KT"
+          fi
           if [ -f "./gradlew" ]; then
             chmod +x gradlew
             ./gradlew assembleDebug
