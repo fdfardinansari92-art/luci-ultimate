@@ -28,6 +28,9 @@ jobs:
           echo "Building in: $ROOT"
           cd "$ROOT"
           sed -i 's/FAIL_ON_PROJECT_REPOS/PREFER_PROJECT/g' settings.gradle settings.gradle.kts 2>/dev/null || true
+          touch gradle.properties
+          grep -q "android.useAndroidX" gradle.properties || echo "android.useAndroidX=true" >> gradle.properties
+          grep -q "android.enableJetifier" gradle.properties || echo "android.enableJetifier=true" >> gradle.properties
           if [ -f "./gradlew" ]; then
             chmod +x gradlew
             ./gradlew assembleDebug
