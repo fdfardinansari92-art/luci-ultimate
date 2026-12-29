@@ -31,6 +31,20 @@ jobs:
           touch gradle.properties
           grep -q "android.useAndroidX" gradle.properties || echo "android.useAndroidX=true" >> gradle.properties
           grep -q "android.enableJetifier" gradle.properties || echo "android.enableJetifier=true" >> gradle.properties
+          sed -i 's/@mipmap\/ic_launcher_round/@mipmap\/ic_launcher/g' app/src/main/AndroidManifest.xml 2>/dev/null || true
+          if ! find app/src/main/res -name "ic_launcher.*" | grep -q .; then
+            mkdir -p app/src/main/res/drawable
+            cat > app/src/main/res/drawable/ic_launcher_fallback.xml << 'EOF'
+          <vector xmlns:android="http://android.com"
+              android:width="48dp"
+              android:height="48dp"
+              android:viewportWidth="48"
+              android:viewportHeight="48">
+            <path android:fillColor="#3DDC84" android:pathData="M0,0h48v48h-48z"/>
+          </vector>
+          EOF
+            sed -i 's/@mipmap\/ic_launcher/@drawable\/ic_launcher_fallback/g' app/src/main/AndroidManifest.xml 2>/dev/null || true
+          fi
           if [ -f "./gradlew" ]; then
             chmod +x gradlew
             ./gradlew assembleDebug
